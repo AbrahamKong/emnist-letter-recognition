@@ -1,0 +1,113 @@
+/Users/akong/Documents/Code/emnist-letter-recognition/.venv/lib/python3.9/site-packages/sklearn/linear_model/_logistic.py:465: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/Users/akong/Documents/Code/emnist-letter-recognition/src/train.py:175: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter will be the default. To switch now, set dynamo=True in torch.onnx.export. This new exporter supports features like exporting LLMs with DynamicCache. We encourage you to try it and share feedback to help improve the experience. Learn more about the new export logic: https://pytorch.org/docs/stable/onnx_dynamo.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html.
+  torch.onnx.export(model, torch.zeros(1, 1, 28, 28), path, input_names=["image"], output_names=["logits"],
+train 112,320  val 12,480  test 20,800  device mps
+Logistic regression (pixels)
+  test acc 0.7236  (21s)
+Random forest (HOG features)
+  test acc 0.8911  (87s)
+CNN (PyTorch)
+  epoch 1/12  val acc 0.9118
+  epoch 2/12  val acc 0.9321
+  epoch 3/12  val acc 0.9399
+  epoch 4/12  val acc 0.9417
+  epoch 5/12  val acc 0.9449
+  epoch 6/12  val acc 0.9482
+  epoch 7/12  val acc 0.9490
+  epoch 8/12  val acc 0.9482
+  epoch 9/12  val acc 0.9549
+  epoch 10/12  val acc 0.9527
+  epoch 11/12  val acc 0.9537
+  epoch 12/12  val acc 0.9537
+  test acc 0.9525  (330s)
+{
+ "models": {
+  "Logistic regression (pixels)": {
+   "test_accuracy": 0.7236,
+   "train_seconds": 20.6
+  },
+  "Random forest (HOG features)": {
+   "test_accuracy": 0.8911,
+   "train_seconds": 87.0
+  },
+  "CNN (PyTorch)": {
+   "test_accuracy": 0.9525,
+   "train_seconds": 330.1
+  }
+ },
+ "most_confused_pairs": [
+  {
+   "pair": "I/L",
+   "total": 336,
+   "I->L": 189,
+   "L->I": 147
+  },
+  {
+   "pair": "G/Q",
+   "total": 151,
+   "G->Q": 92,
+   "Q->G": 59
+  },
+  {
+   "pair": "U/V",
+   "total": 50,
+   "U->V": 32,
+   "V->U": 18
+  },
+  {
+   "pair": "I/J",
+   "total": 31,
+   "I->J": 8,
+   "J->I": 23
+  },
+  {
+   "pair": "D/O",
+   "total": 24,
+   "D->O": 14,
+   "O->D": 10
+  },
+  {
+   "pair": "H/N",
+   "total": 21,
+   "H->N": 11,
+   "N->H": 10
+  },
+  {
+   "pair": "V/Y",
+   "total": 19,
+   "V->Y": 18,
+   "Y->V": 1
+  },
+  {
+   "pair": "X/Y",
+   "total": 18,
+   "X->Y": 10,
+   "Y->X": 8
+  },
+  {
+   "pair": "A/Q",
+   "total": 18,
+   "A->Q": 4,
+   "Q->A": 14
+  },
+  {
+   "pair": "C/E",
+   "total": 14,
+   "C->E": 10,
+   "E->C": 4
+  }
+ ],
+ "onnx": {
+  "agreement_with_pytorch_on_2000_test_images": 1.0,
+  "bytes": 1882887
+ },
+ "mean_letter_box_px": 23.68,
+ "total_seconds": 439.3
+}

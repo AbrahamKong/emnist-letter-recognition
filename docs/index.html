@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Handwritten Letter Recognition (EMNIST)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Handwritten letter recognition</h1>
+  <p class="lede">Draw one letter (A–Z, upper or lower case). A small CNN trained on EMNIST Letters runs
+    right here in your browser with ONNX Runtime Web: nothing is uploaded.</p>
+
+  <section class="row">
+    <div class="panel">
+      <canvas id="pad" width="280" height="280" aria-label="Drawing area"></canvas>
+      <div class="buttons">
+        <button id="clear" type="button">Clear</button>
+      </div>
+    </div>
+    <div class="panel">
+      <p class="label">What the model sees (28 × 28)</p>
+      <canvas id="seen" width="140" height="140"></canvas>
+      <p class="label">Prediction</p>
+      <div id="top" class="big">–</div>
+      <ol id="probs"></ol>
+    </div>
+  </section>
+
+  <p id="status" class="status">Loading model…</p>
+  <pre id="selftest" hidden></pre>
+
+  <footer>
+    <a href="https://github.com/AbrahamKong/emnist-letter-recognition">Source, training code and results</a>
+  </footer>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/ort.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

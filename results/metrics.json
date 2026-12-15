@@ -1,0 +1,274 @@
+{
+  "quick": false,
+  "seed": 0,
+  "device": "mps",
+  "sizes": {
+    "train": 112320,
+    "val": 12480,
+    "test": 20800
+  },
+  "models": {
+    "Logistic regression (pixels)": {
+      "test_accuracy": 0.7236,
+      "train_seconds": 20.6
+    },
+    "Random forest (HOG features)": {
+      "test_accuracy": 0.8911,
+      "train_seconds": 87.0
+    },
+    "CNN (PyTorch)": {
+      "test_accuracy": 0.9525,
+      "train_seconds": 330.1
+    }
+  },
+  "cnn_epochs": [
+    {
+      "epoch": 1,
+      "val_accuracy": 0.9118
+    },
+    {
+      "epoch": 2,
+      "val_accuracy": 0.9321
+    },
+    {
+      "epoch": 3,
+      "val_accuracy": 0.9399
+    },
+    {
+      "epoch": 4,
+      "val_accuracy": 0.9417
+    },
+    {
+      "epoch": 5,
+      "val_accuracy": 0.9449
+    },
+    {
+      "epoch": 6,
+      "val_accuracy": 0.9482
+    },
+    {
+      "epoch": 7,
+      "val_accuracy": 0.949
+    },
+    {
+      "epoch": 8,
+      "val_accuracy": 0.9482
+    },
+    {
+      "epoch": 9,
+      "val_accuracy": 0.9549
+    },
+    {
+      "epoch": 10,
+      "val_accuracy": 0.9527
+    },
+    {
+      "epoch": 11,
+      "val_accuracy": 0.9537
+    },
+    {
+      "epoch": 12,
+      "val_accuracy": 0.9537
+    }
+  ],
+  "cnn_per_letter": {
+    "A": {
+      "precision": 0.9523,
+      "recall": 0.9725,
+      "f1-score": 0.9623
+    },
+    "B": {
+      "precision": 0.9899,
+      "recall": 0.985,
+      "f1-score": 0.9875
+    },
+    "C": {
+      "precision": 0.9788,
+      "recall": 0.9788,
+      "f1-score": 0.9788
+    },
+    "D": {
+      "precision": 0.9664,
+      "recall": 0.97,
+      "f1-score": 0.9682
+    },
+    "E": {
+      "precision": 0.9765,
+      "recall": 0.9862,
+      "f1-score": 0.9813
+    },
+    "F": {
+      "precision": 0.9873,
+      "recall": 0.9738,
+      "f1-score": 0.9805
+    },
+    "G": {
+      "precision": 0.8982,
+      "recall": 0.86,
+      "f1-score": 0.8787
+    },
+    "H": {
+      "precision": 0.9676,
+      "recall": 0.9712,
+      "f1-score": 0.9694
+    },
+    "I": {
+      "precision": 0.775,
+      "recall": 0.745,
+      "f1-score": 0.7597
+    },
+    "J": {
+      "precision": 0.9818,
+      "recall": 0.9463,
+      "f1-score": 0.9637
+    },
+    "K": {
+      "precision": 0.9912,
+      "recall": 0.9825,
+      "f1-score": 0.9868
+    },
+    "L": {
+      "precision": 0.7608,
+      "recall": 0.795,
+      "f1-score": 0.7775
+    },
+    "M": {
+      "precision": 0.9864,
+      "recall": 0.9938,
+      "f1-score": 0.99
+    },
+    "N": {
+      "precision": 0.9675,
+      "recall": 0.9675,
+      "f1-score": 0.9675
+    },
+    "O": {
+      "precision": 0.9798,
+      "recall": 0.9712,
+      "f1-score": 0.9755
+    },
+    "P": {
+      "precision": 0.9888,
+      "recall": 0.9938,
+      "f1-score": 0.9913
+    },
+    "Q": {
+      "precision": 0.8767,
+      "recall": 0.8975,
+      "f1-score": 0.887
+    },
+    "R": {
+      "precision": 0.9774,
+      "recall": 0.9712,
+      "f1-score": 0.9743
+    },
+    "S": {
+      "precision": 0.9912,
+      "recall": 0.9888,
+      "f1-score": 0.99
+    },
+    "T": {
+      "precision": 0.9813,
+      "recall": 0.985,
+      "f1-score": 0.9832
+    },
+    "U": {
+      "precision": 0.9606,
+      "recall": 0.945,
+      "f1-score": 0.9527
+    },
+    "V": {
+      "precision": 0.947,
+      "recall": 0.9387,
+      "f1-score": 0.9429
+    },
+    "W": {
+      "precision": 0.9912,
+      "recall": 0.9875,
+      "f1-score": 0.9894
+    },
+    "X": {
+      "precision": 0.9691,
+      "recall": 0.98,
+      "f1-score": 0.9745
+    },
+    "Y": {
+      "precision": 0.9435,
+      "recall": 0.9812,
+      "f1-score": 0.962
+    },
+    "Z": {
+      "precision": 0.9815,
+      "recall": 0.9975,
+      "f1-score": 0.9895
+    }
+  },
+  "most_confused_pairs": [
+    {
+      "pair": "I/L",
+      "total": 336,
+      "I->L": 189,
+      "L->I": 147
+    },
+    {
+      "pair": "G/Q",
+      "total": 151,
+      "G->Q": 92,
+      "Q->G": 59
+    },
+    {
+      "pair": "U/V",
+      "total": 50,
+      "U->V": 32,
+      "V->U": 18
+    },
+    {
+      "pair": "I/J",
+      "total": 31,
+      "I->J": 8,
+      "J->I": 23
+    },
+    {
+      "pair": "D/O",
+      "total": 24,
+      "D->O": 14,
+      "O->D": 10
+    },
+    {
+      "pair": "H/N",
+      "total": 21,
+      "H->N": 11,
+      "N->H": 10
+    },
+    {
+      "pair": "V/Y",
+      "total": 19,
+      "V->Y": 18,
+      "Y->V": 1
+    },
+    {
+      "pair": "X/Y",
+      "total": 18,
+      "X->Y": 10,
+      "Y->X": 8
+    },
+    {
+      "pair": "A/Q",
+      "total": 18,
+      "A->Q": 4,
+      "Q->A": 14
+    },
+    {
+      "pair": "C/E",
+      "total": 14,
+      "C->E": 10,
+      "E->C": 4
+    }
+  ],
+  "onnx": {
+    "agreement_with_pytorch_on_2000_test_images": 1.0,
+    "bytes": 1882887
+  },
+  "mean_letter_box_px": 23.68,
+  "total_seconds": 439.3
+}

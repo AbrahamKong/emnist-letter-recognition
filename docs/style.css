@@ -1,0 +1,22 @@
+:root { color-scheme: light dark; --ink: #1d1d1f; --muted: #6e6e73; --line: #d2d2d7; --accent: #0a66c2; --bg: #fff; }
+@media (prefers-color-scheme: dark) { :root { --ink: #f5f5f7; --muted: #a1a1a6; --line: #3a3a3c; --accent: #4ea1ff; --bg: #111; } }
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); }
+main { max-width: 760px; margin: 0 auto; padding: 32px 20px 48px; }
+h1 { font-size: 1.8rem; margin: 0 0 8px; }
+.lede { color: var(--muted); margin: 0 0 24px; }
+.row { display: flex; gap: 32px; flex-wrap: wrap; }
+.panel { flex: 1 1 280px; }
+#pad { width: 280px; height: 280px; max-width: 100%; background: #000; border-radius: 12px; touch-action: none; cursor: crosshair; }
+#seen { width: 140px; height: 140px; background: #000; border-radius: 8px; image-rendering: pixelated; }
+.buttons { margin-top: 12px; }
+button { font: inherit; padding: 8px 18px; border-radius: 8px; border: 1px solid var(--line); background: transparent; color: var(--ink); cursor: pointer; }
+button:hover { border-color: var(--accent); color: var(--accent); }
+.label { color: var(--muted); font-size: .9rem; margin: 0 0 6px; }
+.big { font-size: 3.5rem; font-weight: 700; line-height: 1; margin-bottom: 8px; }
+#probs { list-style: none; padding: 0; margin: 0; }
+#probs li { display: grid; grid-template-columns: 1.5em 1fr 3.5em; gap: 8px; align-items: center; font-variant-numeric: tabular-nums; }
+#probs .bar { height: 10px; background: var(--accent); border-radius: 5px; }
+.status { color: var(--muted); font-size: .9rem; }
+footer { margin-top: 32px; font-size: .9rem; }
+a { color: var(--accent); }
